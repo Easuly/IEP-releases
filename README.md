@@ -8,7 +8,7 @@ A fast image editor with local AI. Remove backgrounds, upscale, blur and erase o
 - Windows 10 or 11, 64-bit
 - Presets for NVIDIA GTX 10 to RTX 50. AMD, Intel and CPU also work.
 - AI models are downloaded once, on first use.
-- By using IEP you accept the [Terms of Use](TERMS.md#iep-terms-of-use). See also the [Privacy Policy](PRIVACY.md#iep-privacy-policy).
+- By using IEP you accept the [Terms of Use](TERMS.md). See also the [Privacy Policy](PRIVACY.md).
 
 ---
 
