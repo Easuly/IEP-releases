@@ -8,6 +8,7 @@ A fast image editor with local AI. Remove backgrounds, upscale, blur and erase o
 - Windows 10 or 11, 64-bit
 - Presets for NVIDIA GTX 10 to RTX 50. AMD, Intel and CPU also work.
 - AI models are downloaded once, on first use.
+- By using IEP you accept the [Terms of Use](TERMS.md#iep-terms-of-use). See also the [Privacy Policy](PRIVACY.md#iep-privacy-policy).
 
 ---
 
@@ -28,3 +29,5 @@ A fast image editor with local AI. Remove backgrounds, upscale, blur and erase o
 아직 코드 서명이 없어서 Windows가 "PC 보호" 창을 띄울 수 있어요. 이때는 추가 정보 → 실행을 누르면 돼요.
 
 사용한 오픈소스는 [THIRD_PARTY.md](THIRD_PARTY.md)에 정리했어요.
+
+앱을 사용하면 [이용약관](TERMS.md)에 동의한 것으로 봐요. 정보를 어떻게 다루는지는 [개인정보처리방침](PRIVACY.md)에 있어요.
