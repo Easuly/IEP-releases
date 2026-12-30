@@ -1,8 +1,8 @@
 # IEP Terms of Use
 
-Effective December 27, 2026
+Effective December 30, 2026
 
-These terms apply to IEP (the "app"), an image editor for Windows published by Easuly (the "developer"). By installing or using the app you accept them. If you do not agree, please do not use the app and uninstall it.
+These terms apply to IEP (the "app"), an image editor for Windows, Linux and macOS published by Easuly (the "developer"). By installing or using the app you accept them. If you do not agree, please do not use the app and uninstall it.
 
 ## 1. License
 
